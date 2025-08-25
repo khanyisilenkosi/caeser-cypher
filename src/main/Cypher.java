@@ -19,6 +19,19 @@ public class Cypher {
     return result.toString();
     }
 
+    public static void main(String [] args){
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter text to encrypt: ");
+        String inputText = scanner.nextLine();
+
+        System.out.print("Enter shift key (0-25): ");
+        int shiftKey = scanner.nextInt();
+
+        String encrypted = encrypt(inputText, shiftKey);
+        System.out.println("Encrypt text: " + encrypted);
+    }
+
 //    char[] chars = text.toCharArray();
 //
 //    for (int i = 0; i < chars.length; i++) {
